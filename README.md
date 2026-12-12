@@ -66,3 +66,15 @@ Start with clearly labeled simulation in **IoT Centre**. For a real board, regis
 - For developer tests, install `requirements-dev.lock` with `python -m pip install --require-hashes -r requirements-dev.lock`, run `python -m pytest -q`, then `python scripts/browser_check.py --all-apps`. Use a compatible local Chromium or install one with `python -m playwright install chromium`.
 - `npm ci` and `npm run build` recreate the shared bundled icon sprite and font. Node is optional for everyday use.
 - Run the main workspace on a private computer. See the threat model before binding it to other interfaces. [Security model](SECURITY.md)
+
+## Repository verification
+
+The initial public source release (`203f952`) was verified from a fresh clone.
+
+- **Source download** — GitHub’s ZIP matched all 208 tracked files byte for byte.
+- **Linux** — The documented install and startup commands and the asset build succeeded. All 22 tests and 13 subtests passed.
+- **Chromium** — All 96 app routes opened, including AI Chat and Settings. The desktop passed checks at six viewport sizes.
+- **Local AI** — Chat streamed a reply through llama.cpp. The SmolLM2 starter model failed a simple arithmetic prompt.
+- **Cross-platform CI** — The macOS test for extracting text from a Writer-exported PDF returned HTTP 422. GitHub Actions canceled the Windows and Ubuntu jobs before they finished. [View the initial CI run](https://github.com/sardermdasif20/aerium-vibecoded-ai/actions/runs/49040933563)
+
+See the [verification report](docs/VERIFICATION.md) for additional test coverage.
