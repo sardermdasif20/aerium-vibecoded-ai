@@ -1,0 +1,1 @@
+{"name":"aerium-code-editor","private":true,"type":"module","scripts":{"build":"esbuild entry.js --bundle --minify --format=esm --outfile=../../../web/modules/professional/editor.js --legal-comments=eof"}}

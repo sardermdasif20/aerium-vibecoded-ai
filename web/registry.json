@@ -1,0 +1,1796 @@
+[
+  {
+    "id": "productivity-hub",
+    "name": "Productivity Hub",
+    "icon": "ClipboardList",
+    "description": "See due tasks, recent documents, and AI drafts in one place.",
+    "category": "Professional",
+    "module": "professional",
+    "route": "#app/productivity-hub",
+    "capabilities": [
+      "See due tasks, recent documents, and AI drafts in one place"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "build-anything",
+    "name": "Build Anything",
+    "icon": "WandSparkles",
+    "description": "Generate a sandboxed application with a configured model.",
+    "category": "Intelligence",
+    "module": "intelligence",
+    "route": "#app/build-anything",
+    "capabilities": [
+      "Generate a sandboxed application with a configured model"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [
+      "AI features require a model"
+    ],
+    "status": "Partial",
+    "offline": false
+  },
+  {
+    "id": "ai-chat",
+    "name": "AI Chat",
+    "icon": "MessagesSquare",
+    "description": "Talk with a local or configured AI model.",
+    "category": "Intelligence",
+    "module": "intelligence",
+    "route": "#app/ai-chat",
+    "capabilities": [
+      "Talk with a local or configured AI model"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [
+      "AI features require a model"
+    ],
+    "status": "Partial",
+    "offline": false
+  },
+  {
+    "id": "deep-thinking",
+    "name": "Deep Thinking",
+    "icon": "BrainCircuit",
+    "description": "Work through a question and check its assumptions.",
+    "category": "Intelligence",
+    "module": "intelligence",
+    "route": "#app/deep-thinking",
+    "capabilities": [
+      "Work through a question and check its assumptions"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [
+      "AI features require a model"
+    ],
+    "status": "Partial",
+    "offline": false
+  },
+  {
+    "id": "deep-research",
+    "name": "Deep Research",
+    "icon": "Telescope",
+    "description": "Collect sources and investigate evidence.",
+    "category": "Intelligence",
+    "module": "intelligence",
+    "route": "#app/deep-research",
+    "capabilities": [
+      "Collect sources and investigate evidence"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "Search the Crossref and Wikipedia indexes"
+    ],
+    "dependencies": [
+      "Live search requires internet"
+    ],
+    "status": "Partial",
+    "offline": false
+  },
+  {
+    "id": "ai-council",
+    "name": "AI Council",
+    "icon": "Orbit",
+    "description": "Compare independent model reviews and synthesize an answer.",
+    "category": "Intelligence",
+    "module": "intelligence",
+    "route": "#app/ai-council",
+    "capabilities": [
+      "Compare independent model reviews and synthesize an answer"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [
+      "AI features require a model"
+    ],
+    "status": "Partial",
+    "offline": false
+  },
+  {
+    "id": "model-arena",
+    "name": "Model Arena",
+    "icon": "Columns2",
+    "description": "Compare responses side by side and record a vote.",
+    "category": "Intelligence",
+    "module": "intelligence",
+    "route": "#app/model-arena",
+    "capabilities": [
+      "Compare responses side by side and record a vote"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [
+      "AI features require a model"
+    ],
+    "status": "Partial",
+    "offline": false
+  },
+  {
+    "id": "agents",
+    "name": "Agents",
+    "icon": "Workflow",
+    "description": "Review a proposed sequence of authorized actions.",
+    "category": "Intelligence",
+    "module": "intelligence",
+    "route": "#app/agents",
+    "capabilities": [
+      "Review a proposed sequence of authorized actions"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [
+      "AI features require a model"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "custom-assistants",
+    "name": "Custom Assistants",
+    "icon": "Bot",
+    "description": "Save reusable instructions for an assistant.",
+    "category": "Intelligence",
+    "module": "intelligence",
+    "route": "#app/custom-assistants",
+    "capabilities": [
+      "Save reusable instructions for an assistant"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [
+      "AI features require a model"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "prompt-lab",
+    "name": "Prompt Lab",
+    "icon": "FlaskConical",
+    "description": "Write, test and refine prompts.",
+    "category": "Intelligence",
+    "module": "intelligence",
+    "route": "#app/prompt-lab",
+    "capabilities": [
+      "Write, test and refine prompts"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [
+      "AI features require a model"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "memory-galaxy",
+    "name": "Memory Galaxy",
+    "icon": "Waypoints",
+    "description": "Explore and edit saved memory.",
+    "category": "Intelligence",
+    "module": "life",
+    "route": "#app/memory-galaxy",
+    "capabilities": [
+      "Explore and edit saved memory"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "artifacts",
+    "name": "Artifacts",
+    "icon": "PanelsTopLeft",
+    "description": "Edit and preview sandboxed web artifacts.",
+    "category": "Intelligence",
+    "module": "intelligence",
+    "route": "#app/artifacts",
+    "capabilities": [
+      "Edit and preview sandboxed web artifacts"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "infinite-canvas",
+    "name": "Infinite Canvas",
+    "icon": "Spline",
+    "description": "Arrange notes and ideas on an open canvas.",
+    "category": "Intelligence",
+    "module": "life",
+    "route": "#app/infinite-canvas",
+    "capabilities": [
+      "Arrange notes and ideas on an open canvas"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "project-time-machine",
+    "name": "Project Time Machine",
+    "icon": "History",
+    "description": "Inspect and restore saved record versions.",
+    "category": "Intelligence",
+    "module": "intelligence",
+    "route": "#app/project-time-machine",
+    "capabilities": [
+      "Inspect and restore saved record versions"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "developer-studio",
+    "name": "Developer Studio",
+    "icon": "SquareCode",
+    "description": "Edit source files and inspect project changes.",
+    "category": "Professional",
+    "module": "professional",
+    "route": "#app/developer-studio",
+    "capabilities": [
+      "Edit source files and inspect project changes"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "writer",
+    "name": "Writer",
+    "icon": "FilePenLine",
+    "description": "Write, format and export documents.",
+    "category": "Professional",
+    "module": "professional",
+    "route": "#app/writer",
+    "capabilities": [
+      "Write, format and export documents"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "sheets",
+    "name": "Sheets",
+    "icon": "Table2",
+    "description": "Edit tables, calculate formulas and exchange spreadsheets.",
+    "category": "Professional",
+    "module": "professional",
+    "route": "#app/sheets",
+    "capabilities": [
+      "Edit tables, calculate formulas and exchange spreadsheets"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "slides",
+    "name": "Slides",
+    "icon": "Presentation",
+    "description": "Compose and present a slide deck.",
+    "category": "Professional",
+    "module": "professional",
+    "route": "#app/slides",
+    "capabilities": [
+      "Compose and present a slide deck"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "pdf-studio",
+    "name": "PDF Studio",
+    "icon": "Files",
+    "description": "Read and organize PDF documents.",
+    "category": "Professional",
+    "module": "professional",
+    "route": "#app/pdf-studio",
+    "capabilities": [
+      "Read and organize PDF documents"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "data-lab",
+    "name": "Data Lab",
+    "icon": "ChartNoAxesCombined",
+    "description": "Inspect datasets and compute statistics.",
+    "category": "Professional",
+    "module": "professional",
+    "route": "#app/data-lab",
+    "capabilities": [
+      "Inspect datasets and compute statistics"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "business-studio",
+    "name": "Business Studio",
+    "icon": "BriefcaseBusiness",
+    "description": "Prepare editable business documents.",
+    "category": "Professional",
+    "module": "professional",
+    "route": "#app/business-studio",
+    "capabilities": [
+      "Prepare editable business documents"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "project-manager",
+    "name": "Project Manager",
+    "icon": "Kanban",
+    "description": "Track project work on a board.",
+    "category": "Professional",
+    "module": "professional",
+    "route": "#app/project-manager",
+    "capabilities": [
+      "Track project work on a board"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "automation-studio",
+    "name": "Automation Studio",
+    "icon": "GitBranch",
+    "description": "Build and inspect device automation rules.",
+    "category": "Professional",
+    "module": "hardware",
+    "route": "#app/automation-studio",
+    "capabilities": [
+      "Build and inspect device automation rules"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "meeting-assistant",
+    "name": "Meeting Assistant",
+    "icon": "MicVocal",
+    "description": "Capture notes and organize meeting records.",
+    "category": "Professional",
+    "module": "professional",
+    "route": "#app/meeting-assistant",
+    "capabilities": [
+      "Capture notes and organize meeting records"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "User-approved media capture"
+    ],
+    "dependencies": [
+      "Some features depend on device or local media engine"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "api-laboratory",
+    "name": "API Laboratory",
+    "icon": "Braces",
+    "description": "Compose and inspect supported API requests.",
+    "category": "Professional",
+    "module": "professional",
+    "route": "#app/api-laboratory",
+    "capabilities": [
+      "Compose and inspect supported API requests"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "database-studio",
+    "name": "Database Studio",
+    "icon": "Database",
+    "description": "Query a local SQL workspace.",
+    "category": "Professional",
+    "module": "professional",
+    "route": "#app/database-studio",
+    "capabilities": [
+      "Query a local SQL workspace"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "image-studio",
+    "name": "Image Studio",
+    "icon": "Image",
+    "description": "Adjust and export images.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/image-studio",
+    "capabilities": [
+      "Adjust and export images"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [
+      "Some features depend on device or local media engine"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "video-studio",
+    "name": "Video Studio",
+    "icon": "Clapperboard",
+    "description": "Work with video clips.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/video-studio",
+    "capabilities": [
+      "Work with video clips"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [
+      "Some features depend on device or local media engine"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "animation-studio",
+    "name": "Animation Studio",
+    "icon": "FlipHorizontal2",
+    "description": "Compose motion and animation.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/animation-studio",
+    "capabilities": [
+      "Compose motion and animation"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "audio-studio",
+    "name": "Audio Studio",
+    "icon": "AudioLines",
+    "description": "Capture and edit audio.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/audio-studio",
+    "capabilities": [
+      "Capture and edit audio"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "User-approved media capture"
+    ],
+    "dependencies": [
+      "Some features depend on device or local media engine"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "music-laboratory",
+    "name": "Music Laboratory",
+    "icon": "Music2",
+    "description": "Compose patterns and melodies.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/music-laboratory",
+    "capabilities": [
+      "Compose patterns and melodies"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "podcast-studio",
+    "name": "Podcast Studio",
+    "icon": "Podcast",
+    "description": "Record spoken audio.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/podcast-studio",
+    "capabilities": [
+      "Record spoken audio"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "User-approved media capture"
+    ],
+    "dependencies": [
+      "Some features depend on device or local media engine"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "voice-studio",
+    "name": "Voice Studio",
+    "icon": "Speech",
+    "description": "Listen to text using installed voices.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/voice-studio",
+    "capabilities": [
+      "Listen to text using installed voices"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [
+      "Some features depend on device or local media engine"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "design-studio",
+    "name": "Design Studio",
+    "icon": "PenTool",
+    "description": "Create compositions from editable shapes.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/design-studio",
+    "capabilities": [
+      "Create compositions from editable shapes"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "3d-studio",
+    "name": "3D Studio",
+    "icon": "Box",
+    "description": "Inspect and transform 3D objects.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/3d-studio",
+    "capabilities": [
+      "Inspect and transform 3D objects"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "pixel-art-studio",
+    "name": "Pixel Art Studio",
+    "icon": "Grid2X2",
+    "description": "Draw in a pixel grid.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/pixel-art-studio",
+    "capabilities": [
+      "Draw in a pixel grid"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "wallpaper-studio",
+    "name": "Wallpaper Studio",
+    "icon": "Wallpaper",
+    "description": "Design custom backgrounds.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/wallpaper-studio",
+    "capabilities": [
+      "Design custom backgrounds"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "icon-studio",
+    "name": "Icon Studio",
+    "icon": "Shapes",
+    "description": "Create small graphic assets.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/icon-studio",
+    "capabilities": [
+      "Create small graphic assets"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "live-multimodal-assistant",
+    "name": "Live Multimodal Assistant",
+    "icon": "ScanFace",
+    "description": "Capture permitted camera and screen inputs.",
+    "category": "Creative",
+    "module": "creative",
+    "route": "#app/live-multimodal-assistant",
+    "capabilities": [
+      "Capture permitted camera and screen inputs"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "User-approved media capture"
+    ],
+    "dependencies": [
+      "Some features depend on device or local media engine"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "electronics-studio",
+    "name": "Electronics Studio",
+    "icon": "CircuitBoard",
+    "description": "Connect boards and explore low-voltage experiments.",
+    "category": "Hardware",
+    "module": "hardware",
+    "route": "#app/electronics-studio",
+    "capabilities": [
+      "Connect boards and explore low-voltage experiments"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "Explicitly select and connect supported hardware"
+    ],
+    "dependencies": [
+      "Physical hardware optional for available workflows"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "firmware-studio",
+    "name": "Firmware Studio",
+    "icon": "Cpu",
+    "description": "Inspect board firmware and setup instructions.",
+    "category": "Hardware",
+    "module": "hardware",
+    "route": "#app/firmware-studio",
+    "capabilities": [
+      "Inspect board firmware and setup instructions"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "Explicitly select and connect supported hardware"
+    ],
+    "dependencies": [
+      "Physical hardware optional for available workflows"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "iot-centre",
+    "name": "IoT Centre",
+    "icon": "RadioTower",
+    "description": "Register devices and inspect readings.",
+    "category": "Hardware",
+    "module": "hardware",
+    "route": "#app/iot-centre",
+    "capabilities": [
+      "Register devices and inspect readings"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "Explicitly select and connect supported hardware"
+    ],
+    "dependencies": [
+      "Physical hardware optional for available workflows"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "smart-home",
+    "name": "Smart Home",
+    "icon": "HousePlug",
+    "description": "Organize devices and scenes.",
+    "category": "Hardware",
+    "module": "hardware",
+    "route": "#app/smart-home",
+    "capabilities": [
+      "Organize devices and scenes"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "Explicitly select and connect supported hardware"
+    ],
+    "dependencies": [
+      "Physical hardware optional for available workflows"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "circuit-lab",
+    "name": "Circuit Lab",
+    "icon": "Cable",
+    "description": "Explore low-voltage circuit behavior.",
+    "category": "Hardware",
+    "module": "hardware",
+    "route": "#app/circuit-lab",
+    "capabilities": [
+      "Explore low-voltage circuit behavior"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "pinout-explorer",
+    "name": "Pinout Explorer",
+    "icon": "Pin",
+    "description": "Inspect supported board pins.",
+    "category": "Hardware",
+    "module": "hardware",
+    "route": "#app/pinout-explorer",
+    "capabilities": [
+      "Inspect supported board pins"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Implemented",
+    "offline": true
+  },
+  {
+    "id": "serial-monitor",
+    "name": "Serial Monitor",
+    "icon": "Cable",
+    "description": "Read serial device messages.",
+    "category": "Hardware",
+    "module": "hardware",
+    "route": "#app/serial-monitor",
+    "capabilities": [
+      "Read serial device messages"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "Explicitly select and connect supported hardware"
+    ],
+    "dependencies": [
+      "Physical hardware optional for available workflows"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "serial-plotter",
+    "name": "Serial Plotter",
+    "icon": "ChartSpline",
+    "description": "Plot time-series readings.",
+    "category": "Hardware",
+    "module": "hardware",
+    "route": "#app/serial-plotter",
+    "capabilities": [
+      "Plot time-series readings"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "Explicitly select and connect supported hardware"
+    ],
+    "dependencies": [
+      "Physical hardware optional for available workflows"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "robotics-centre",
+    "name": "Robotics Centre",
+    "icon": "Cog",
+    "description": "Inspect approved low-voltage controls.",
+    "category": "Hardware",
+    "module": "hardware",
+    "route": "#app/robotics-centre",
+    "capabilities": [
+      "Inspect approved low-voltage controls"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "Explicitly select and connect supported hardware"
+    ],
+    "dependencies": [
+      "Physical hardware optional for available workflows"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "hardware-diagnostics",
+    "name": "Hardware Diagnostics",
+    "icon": "Activity",
+    "description": "Review connectivity and device logs.",
+    "category": "Hardware",
+    "module": "hardware",
+    "route": "#app/hardware-diagnostics",
+    "capabilities": [
+      "Review connectivity and device logs"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "Explicitly select and connect supported hardware"
+    ],
+    "dependencies": [
+      "Physical hardware optional for available workflows"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "physical-digital-twin",
+    "name": "Physical Digital Twin",
+    "icon": "Boxes",
+    "description": "View reported device state.",
+    "category": "Hardware",
+    "module": "hardware",
+    "route": "#app/physical-digital-twin",
+    "capabilities": [
+      "View reported device state"
+    ],
+    "permissions": [
+      "Local workspace storage",
+      "Explicitly select and connect supported hardware"
+    ],
+    "dependencies": [
+      "Physical hardware optional for available workflows"
+    ],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "ai-tutor",
+    "name": "AI Tutor",
+    "icon": "GraduationCap",
+    "description": "Study a question with a configured model.",
+    "category": "Education",
+    "module": "intelligence",
+    "route": "#app/ai-tutor",
+    "capabilities": [
+      "Study a question with a configured model"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [
+      "AI features require a model"
+    ],
+    "status": "Partial",
+    "offline": false
+  },
+  {
+    "id": "study-notebook",
+    "name": "Study Notebook",
+    "icon": "NotebookPen",
+    "description": "Organize learning notes.",
+    "category": "Education",
+    "module": "life",
+    "route": "#app/study-notebook",
+    "capabilities": [
+      "Organize learning notes"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "flashcards",
+    "name": "Flashcards",
+    "icon": "GalleryHorizontalEnd",
+    "description": "Practice recall with saved cards.",
+    "category": "Education",
+    "module": "life",
+    "route": "#app/flashcards",
+    "capabilities": [
+      "Practice recall with saved cards"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "exam-studio",
+    "name": "Exam Studio",
+    "icon": "ClipboardCheck",
+    "description": "Take quizzes and review answers.",
+    "category": "Education",
+    "module": "life",
+    "route": "#app/exam-studio",
+    "capabilities": [
+      "Take quizzes and review answers"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "language-academy",
+    "name": "Language Academy",
+    "icon": "Languages",
+    "description": "Practice vocabulary and pronunciation.",
+    "category": "Education",
+    "module": "life",
+    "route": "#app/language-academy",
+    "capabilities": [
+      "Practice vocabulary and pronunciation"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "mathematics-lab",
+    "name": "Mathematics Lab",
+    "icon": "Sigma",
+    "description": "Explore equations and graphs.",
+    "category": "Education",
+    "module": "life",
+    "route": "#app/mathematics-lab",
+    "capabilities": [
+      "Explore equations and graphs"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "physics-lab",
+    "name": "Physics Lab",
+    "icon": "Weight",
+    "description": "Experiment with motion.",
+    "category": "Education",
+    "module": "life",
+    "route": "#app/physics-lab",
+    "capabilities": [
+      "Experiment with motion"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "chemistry-lab",
+    "name": "Chemistry Lab",
+    "icon": "Atom",
+    "description": "Explore molecular structures.",
+    "category": "Education",
+    "module": "life",
+    "route": "#app/chemistry-lab",
+    "capabilities": [
+      "Explore molecular structures"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "astronomy-explorer",
+    "name": "Astronomy Explorer",
+    "icon": "Orbit",
+    "description": "Investigate orbital motion.",
+    "category": "Education",
+    "module": "life",
+    "route": "#app/astronomy-explorer",
+    "capabilities": [
+      "Investigate orbital motion"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "programming-academy",
+    "name": "Programming Academy",
+    "icon": "Binary",
+    "description": "Learn algorithms with interactive exercises.",
+    "category": "Education",
+    "module": "life",
+    "route": "#app/programming-academy",
+    "capabilities": [
+      "Learn algorithms with interactive exercises"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "biology-explorer",
+    "name": "Biology Explorer",
+    "icon": "Leaf",
+    "description": "Explore biological systems.",
+    "category": "Education",
+    "module": "life",
+    "route": "#app/biology-explorer",
+    "capabilities": [
+      "Explore biological systems"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "paws-and-tides",
+    "name": "Paws & Tides",
+    "icon": "Fish",
+    "description": "Cast a line, collect fish and customize your cat.",
+    "category": "Entertainment",
+    "module": "games",
+    "route": "#app/paws-and-tides",
+    "capabilities": [
+      "Cast a line, collect fish and customize your cat"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "virtual-companion",
+    "name": "Virtual Companion",
+    "icon": "Cat",
+    "description": "Spend time with your companion.",
+    "category": "Entertainment",
+    "module": "games",
+    "route": "#app/virtual-companion",
+    "capabilities": [
+      "Spend time with your companion"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "aquarium",
+    "name": "Aquarium",
+    "icon": "Waves",
+    "description": "Watch the fish you have collected.",
+    "category": "Entertainment",
+    "module": "games",
+    "route": "#app/aquarium",
+    "capabilities": [
+      "Watch the fish you have collected"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "digital-garden",
+    "name": "Digital Garden",
+    "icon": "Sprout",
+    "description": "Plant and tend a garden.",
+    "category": "Entertainment",
+    "module": "games",
+    "route": "#app/digital-garden",
+    "capabilities": [
+      "Plant and tend a garden"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "cat-cafe",
+    "name": "Cat Café",
+    "icon": "Coffee",
+    "description": "Serve visitors in a cozy café.",
+    "category": "Entertainment",
+    "module": "games",
+    "route": "#app/cat-cafe",
+    "capabilities": [
+      "Serve visitors in a cozy café"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "arcade",
+    "name": "Arcade",
+    "icon": "Gamepad2",
+    "description": "Play quick arcade games.",
+    "category": "Entertainment",
+    "module": "games",
+    "route": "#app/arcade",
+    "capabilities": [
+      "Play quick arcade games"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "puzzle-world",
+    "name": "Puzzle World",
+    "icon": "Puzzle",
+    "description": "Exercise logic and memory.",
+    "category": "Entertainment",
+    "module": "games",
+    "route": "#app/puzzle-world",
+    "capabilities": [
+      "Exercise logic and memory"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "space-explorer",
+    "name": "Space Explorer",
+    "icon": "Rocket",
+    "description": "Pilot a spacecraft.",
+    "category": "Entertainment",
+    "module": "games",
+    "route": "#app/space-explorer",
+    "capabilities": [
+      "Pilot a spacecraft"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "adventure-world",
+    "name": "Adventure World",
+    "icon": "Map",
+    "description": "Explore an interactive adventure.",
+    "category": "Entertainment",
+    "module": "games",
+    "route": "#app/adventure-world",
+    "capabilities": [
+      "Explore an interactive adventure"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "virtual-piano",
+    "name": "Virtual Piano",
+    "icon": "Piano",
+    "description": "Play a synthesized keyboard.",
+    "category": "Entertainment",
+    "module": "creative",
+    "route": "#app/virtual-piano",
+    "capabilities": [
+      "Play a synthesized keyboard"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Implemented",
+    "offline": true
+  },
+  {
+    "id": "racing",
+    "name": "Racing",
+    "icon": "Flag",
+    "description": "Drive a racing course.",
+    "category": "Entertainment",
+    "module": "games",
+    "route": "#app/racing",
+    "capabilities": [
+      "Drive a racing course"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "terrarium",
+    "name": "Terrarium",
+    "icon": "Flower2",
+    "description": "Grow a miniature ecosystem.",
+    "category": "Entertainment",
+    "module": "games",
+    "route": "#app/terrarium",
+    "capabilities": [
+      "Grow a miniature ecosystem"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "calendar",
+    "name": "Calendar",
+    "icon": "CalendarDays",
+    "description": "Plan events and upcoming commitments.",
+    "category": "Personal",
+    "module": "life",
+    "route": "#app/calendar",
+    "capabilities": [
+      "Plan events and upcoming commitments"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "tasks",
+    "name": "Tasks",
+    "icon": "ListChecks",
+    "description": "Organize and complete tasks.",
+    "category": "Personal",
+    "module": "life",
+    "route": "#app/tasks",
+    "capabilities": [
+      "Organize and complete tasks"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "finance",
+    "name": "Finance",
+    "icon": "Wallet",
+    "description": "Record and inspect personal finances.",
+    "category": "Personal",
+    "module": "life",
+    "route": "#app/finance",
+    "capabilities": [
+      "Record and inspect personal finances"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "journal",
+    "name": "Journal",
+    "icon": "BookHeart",
+    "description": "Keep a private local journal.",
+    "category": "Personal",
+    "module": "life",
+    "route": "#app/journal",
+    "capabilities": [
+      "Keep a private local journal"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "meal-planner",
+    "name": "Meal Planner",
+    "icon": "CookingPot",
+    "description": "Plan meals and groceries.",
+    "category": "Personal",
+    "module": "life",
+    "route": "#app/meal-planner",
+    "capabilities": [
+      "Plan meals and groceries"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "fitness-journal",
+    "name": "Fitness Journal",
+    "icon": "HeartPulse",
+    "description": "Track exercise sessions.",
+    "category": "Personal",
+    "module": "life",
+    "route": "#app/fitness-journal",
+    "capabilities": [
+      "Track exercise sessions"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "career-centre",
+    "name": "Career Centre",
+    "icon": "Briefcase",
+    "description": "Track job applications.",
+    "category": "Personal",
+    "module": "life",
+    "route": "#app/career-centre",
+    "capabilities": [
+      "Track job applications"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "travel-planner",
+    "name": "Travel Planner",
+    "icon": "MapPinned",
+    "description": "Organize trips and itineraries.",
+    "category": "Personal",
+    "module": "life",
+    "route": "#app/travel-planner",
+    "capabilities": [
+      "Organize trips and itineraries"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "document-vault",
+    "name": "Document Vault",
+    "icon": "LockKeyhole",
+    "description": "Store encrypted local documents.",
+    "category": "Personal",
+    "module": "life",
+    "route": "#app/document-vault",
+    "capabilities": [
+      "Store encrypted local documents"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "focus-timer",
+    "name": "Focus Timer",
+    "icon": "Timer",
+    "description": "Start a timed focus session.",
+    "category": "Personal",
+    "module": "life",
+    "route": "#app/focus-timer",
+    "capabilities": [
+      "Start a timed focus session"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Implemented",
+    "offline": true
+  },
+  {
+    "id": "digital-safety-centre",
+    "name": "Digital Safety Centre",
+    "icon": "ShieldCheck",
+    "description": "Review personal digital safety practices.",
+    "category": "Personal",
+    "module": "life",
+    "route": "#app/digital-safety-centre",
+    "capabilities": [
+      "Review personal digital safety practices"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "habit-tracker",
+    "name": "Habit Tracker",
+    "icon": "CalendarCheck",
+    "description": "Track routines over time.",
+    "category": "Personal",
+    "module": "life",
+    "route": "#app/habit-tracker",
+    "capabilities": [
+      "Track routines over time"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "settings",
+    "name": "Settings",
+    "icon": "Settings2",
+    "description": "Adjust workspace behavior and accessibility.",
+    "category": "System",
+    "module": "system",
+    "route": "#app/settings",
+    "capabilities": [
+      "Adjust workspace behavior and accessibility"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Implemented",
+    "offline": true
+  },
+  {
+    "id": "file-explorer",
+    "name": "File Explorer",
+    "icon": "FolderOpen",
+    "description": "Find and inspect saved workspace records.",
+    "category": "System",
+    "module": "system",
+    "route": "#app/file-explorer",
+    "capabilities": [
+      "Find and inspect saved workspace records"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Implemented",
+    "offline": true
+  },
+  {
+    "id": "theme-studio",
+    "name": "Theme Studio",
+    "icon": "Palette",
+    "description": "Change the workspace environment.",
+    "category": "System",
+    "module": "system",
+    "route": "#app/theme-studio",
+    "capabilities": [
+      "Change the workspace environment"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "atmosphere-studio",
+    "name": "Atmosphere Studio",
+    "icon": "AudioWaveform",
+    "description": "Mix original procedural ambience.",
+    "category": "System",
+    "module": "creative",
+    "route": "#app/atmosphere-studio",
+    "capabilities": [
+      "Mix original procedural ambience"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "model-manager",
+    "name": "Model Manager",
+    "icon": "Cpu",
+    "description": "Inspect inference providers and models.",
+    "category": "System",
+    "module": "intelligence",
+    "route": "#app/model-manager",
+    "capabilities": [
+      "Inspect inference providers and models"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Partial",
+    "offline": true
+  },
+  {
+    "id": "privacy-centre",
+    "name": "Privacy Centre",
+    "icon": "Fingerprint",
+    "description": "Manage local data and privacy.",
+    "category": "System",
+    "module": "system",
+    "route": "#app/privacy-centre",
+    "capabilities": [
+      "Manage local data and privacy"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Implemented",
+    "offline": true
+  },
+  {
+    "id": "resource-monitor",
+    "name": "Resource Monitor",
+    "icon": "Gauge",
+    "description": "Inspect actual runtime and storage measurements.",
+    "category": "System",
+    "module": "system",
+    "route": "#app/resource-monitor",
+    "capabilities": [
+      "Inspect actual runtime and storage measurements"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Implemented",
+    "offline": true
+  },
+  {
+    "id": "extension-manager",
+    "name": "Extension Manager",
+    "icon": "Blocks",
+    "description": "Install permission-scoped declarative extensions.",
+    "category": "System",
+    "module": "system",
+    "route": "#app/extension-manager",
+    "capabilities": [
+      "Install permission-scoped declarative extensions"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Implemented",
+    "offline": true
+  },
+  {
+    "id": "notification-centre",
+    "name": "Notification Centre",
+    "icon": "Bell",
+    "description": "Review workspace notifications.",
+    "category": "System",
+    "module": "system",
+    "route": "#app/notification-centre",
+    "capabilities": [
+      "Review workspace notifications"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Implemented",
+    "offline": true
+  },
+  {
+    "id": "backup-centre",
+    "name": "Backup Centre",
+    "icon": "Archive",
+    "description": "Export or merge a local workspace backup.",
+    "category": "System",
+    "module": "system",
+    "route": "#app/backup-centre",
+    "capabilities": [
+      "Export or merge a local workspace backup"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Implemented",
+    "offline": true
+  },
+  {
+    "id": "personalization-studio",
+    "name": "Personalization Studio",
+    "icon": "SlidersHorizontal",
+    "description": "Save and restore your workspace profile.",
+    "category": "System",
+    "module": "system",
+    "route": "#app/personalization-studio",
+    "capabilities": [
+      "Save and restore your workspace profile"
+    ],
+    "permissions": [
+      "Local workspace storage"
+    ],
+    "dependencies": [],
+    "status": "Implemented",
+    "offline": true
+  }
+]

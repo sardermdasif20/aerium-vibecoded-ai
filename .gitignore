@@ -1,0 +1,16 @@
+.venv*/
+.env
+.env.*
+!.env.example
+data/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.pio/
+*.sqlite*
+*.gguf
+*.log
+playwright-report/
+test-results/
+.audit-cache/

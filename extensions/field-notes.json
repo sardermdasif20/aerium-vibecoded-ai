@@ -1,0 +1,7 @@
+{
+  "format":"aerium.checklist.v1",
+  "id":"ext-field-notes",
+  "name":"Field notes",
+  "permissions":["own-storage"],
+  "items":["Choose a location","Record an observation","Write a field summary"]
+}

@@ -1,0 +1,15 @@
+AERIUM Portable Chat Repair for Windows x64, version 1.4.2
+
+1. Stop AERIUM by choosing No in its launcher window.
+2. Extract this ZIP and move the AERIUM_CHAT_REPAIR folder next to AERIUM.exe.
+3. Double-click APPLY_AI_UPDATE.cmd inside AERIUM_CHAT_REPAIR.
+4. Open AERIUM.exe and use the browser tab it opens. Press Ctrl+F5 once.
+5. Open AI Chat. If it shows a connection problem, choose Retry connection.
+
+If the launcher says the app is already running, return to its existing launcher
+window and choose Yes to open the current browser address. AERIUM can use a
+different local port when its usual one is busy. If it cannot start, check
+data\launcher.log beside AERIUM.exe.
+
+This patch includes the optional Qwen2.5 1.5B model installer under
+AI Chat > Improve local AI. Your saved data, models and preferences stay in place.

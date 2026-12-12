@@ -1,0 +1,16 @@
+.venv*
+.git
+**/node_modules
+**/.pio
+**/__pycache__
+*.zip
+.env
+data
+.pytest_cache
+.audit-cache
+**/.cache
+**/*.pyc
+**/.env
+**/.env.*
+!.env.example
+**/*.gguf
