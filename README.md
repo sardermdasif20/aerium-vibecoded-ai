@@ -1,5 +1,7 @@
 # AERIUM
 
+[![checks](https://github.com/sardermdasif20/aerium-vibecoded-ai/actions/workflows/check.yml/badge.svg)](https://github.com/sardermdasif20/aerium-vibecoded-ai/actions/workflows/check.yml)
+
 **One intelligence. An entire world.**
 
 AERIUM is a local-first workspace for AI, documents, creative tools, science, electronics and games. The desktop runs in a browser and the local Python service stores workspace records in SQLite. An account is unnecessary. See the [feature matrix](docs/FEATURES.md) for individual application coverage and [verification report](docs/VERIFICATION.md) for test results.
