@@ -5,7 +5,8 @@ import sys
 
 try:
     import resource
-    resource.setrlimit(resource.RLIMIT_AS, (400_000_000, 400_000_000))
+    if sys.platform.startswith("linux"):  # macOS refuses address-space limits
+        resource.setrlimit(resource.RLIMIT_AS, (400_000_000, 400_000_000))
     resource.setrlimit(resource.RLIMIT_CPU, (8, 8))
 except ImportError:
     pass
