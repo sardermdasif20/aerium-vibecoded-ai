@@ -2,6 +2,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import tempfile
 import sqlite3
+from contextlib import closing
 import unittest
 from unittest.mock import patch
 from fastapi.testclient import TestClient
@@ -63,7 +64,7 @@ class Workspace(unittest.TestCase):
         create(self.directory,archive)
         other=Path(self.temp.name)/"restored"
         restore(archive,other)
-        with sqlite3.connect(other/"workspace.sqlite3") as conn:
+        with closing(sqlite3.connect(other/"workspace.sqlite3")) as conn:
             self.assertEqual(conn.execute("SELECT value FROM records").fetchone()[0],'"restorable"')
         with self.assertRaises(ValueError):
             restore(archive,other)
